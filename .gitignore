@@ -1,0 +1,12 @@
+node_modules/
+.env
+artifacts/
+cache/
+typechain-types/
+frontend/.next/
+frontend/node_modules/
+agent/__pycache__/
+agent/decisions.log
+*.pyc
+.env.local
+coverage/
